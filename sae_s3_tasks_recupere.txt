@@ -1,0 +1,40 @@
+Ameliorer ViewHome // front
+	-> carroussel, structure
+	
+Ameliorer ViewProducts // front
+	-> filtres, structure, pagination, recherche
+	
+Ameliorer ViewUser //front
+	-> struture, zone changement mot de passe ? categories avec onglet ?
+	-> ajoute ton la possibilité d'avoir plusieurs adresse ? -> bd, js
+	
+Ameliorer ViewOrders&ViewOrder
+	-> structure, creation panier a partir d'une commande
+	
+Mettre en place de la gestion de User // back
+	-> Amelioration de la classe, dev du model et controleur, integration view
+	
+Rassembler la data // search
+	-> recuperer photo, nom, taille, poid, geoloc, description etc...
+	-> penser aux section a afficher dans la ViewProduct
+	
+Ecrire les INSERT // bd
+	-> ecrire les requetes d'insert pour toute les données metier
+
+#Admin panel, creer :
+- zone creation de nouveaux produits
+	-> interface pratique, traitement des upload d'image
+
+- zone gestion users
+	-> modification manuelle d'email, de isAdmin, vision des infos & commandes
+
+- zone gestion de categories
+
+- zone de gestion de news sur ViewHome ?
+
+- zone de reception de ticket de bugreport ou simple message ? et donc ViewContact
+
+
+
+
+
